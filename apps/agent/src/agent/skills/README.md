@@ -1,0 +1,1 @@
+Skill contributions merged into the app agent: one `<name>/` folder per skill, holding its `SKILL.md` and any files it references. Each loads as an `agents.LocalSkillBundle`; when any is present the agent runs with a files-only sandbox (see `mistralai_capabilities.agents.assembly`). A `_`-prefixed folder is skipped.
