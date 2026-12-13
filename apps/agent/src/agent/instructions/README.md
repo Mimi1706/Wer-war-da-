@@ -1,0 +1,1 @@
+Instruction fragments merged into the app agent: each `<name>.md` here is appended, in name order, after `../instructions.md`. Use one for guidance that spans a capability's tools; a single tool's guidance belongs in its description. A `_`-prefixed fragment is skipped.
